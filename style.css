@@ -1,0 +1,118 @@
+/* Colours are stored once here, so you can change them easily */
+:root {
+    --red: #b3261e;
+    --dark: #2b1d1a;
+    --light: #fff8f6;
+    --grey: #d9cfcc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+}
+
+header {
+    background: var(--red);
+    color: white;
+    text-align: center;
+    padding: 28px 16px;
+}
+
+header h1 {
+    margin: 0 0 6px;
+    font-size: 2.2rem;
+}
+
+header p {
+    margin: 0;
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px 16px 40px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border: 1px solid var(--grey);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+}
+
+.item h3 {
+    margin: 0 0 4px;
+    font-size: 1.1rem;
+}
+
+.price {
+    margin: 0;
+    color: var(--red);
+    font-weight: bold;
+}
+
+.counter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.counter button {
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--red);
+    background: white;
+    color: var(--red);
+    font-size: 1.3rem;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.counter button:hover {
+    background: var(--red);
+    color: white;
+}
+
+.count {
+    min-width: 24px;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.summary {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.total-line {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+#order-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #1a7f37;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+#order-btn:disabled {
+    background: var(--grey);
+    color: #7a6e6a;
+    cursor: not-allowed;
+}

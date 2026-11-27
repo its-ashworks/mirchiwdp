@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirchi Restaurant | Order on WhatsApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mirchi</h1>
+        <p>Choose your food, then send your order on WhatsApp.</p>
+    </header>
+
+    <main>
+        <h2>Menu</h2>
+
+        <!-- Each item has data-name and data-price. JavaScript reads these. -->
+        <div class="item" data-name="Paneer Butter Masala" data-price="200">
+            <div class="info">
+                <h3>Paneer Butter Masala</h3>
+                <p class="price">₹200</p>
+            </div>
+            <div class="counter">
+                <button class="minus" aria-label="Remove one Paneer Butter Masala">−</button>
+                <span class="count">0</span>
+                <button class="plus" aria-label="Add one Paneer Butter Masala">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Roti" data-price="10">
+            <div class="info">
+                <h3>Roti</h3>
+                <p class="price">₹10 each</p>
+            </div>
+            <div class="counter">
+                <button class="minus" aria-label="Remove one Roti">−</button>
+                <span class="count">0</span>
+                <button class="plus" aria-label="Add one Roti">+</button>
+            </div>
+        </div>
+
+        <div class="summary">
+            <p class="total-line">Total: ₹<span id="total">0</span></p>
+            <button id="order-btn" disabled>Order on WhatsApp</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
