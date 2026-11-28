@@ -1,52 +1,233 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mirchi Restaurant | Order on WhatsApp</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mirchi Taste of Bihar</title>
+<meta name="description" content="Mirchi, Taste of Bihar. Paneer butter masala, butter chicken, chilli chicken, naan and tandoori roti. Order on WhatsApp.">
+<link rel="icon" href="logo.webp" type="image/webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Yatra+One&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Mirchi</h1>
-        <p>Choose your food, then send your order on WhatsApp.</p>
-    </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-veg" viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="3.5" fill="currentColor"/></symbol>
+    <symbol id="i-nonveg" viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 4l4.2 7.5H3.8z" fill="currentColor"/></symbol>
+    <symbol id="i-bowl" viewBox="0 0 64 64"><path d="M8 30h48c0 14-10 24-24 24S8 44 8 30z" fill="currentColor"/><path d="M5 29h54" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M22 22c-3-4 3-6 0-10M32 22c-3-4 3-6 0-10M42 22c-3-4 3-6 0-10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-naan" viewBox="0 0 64 64"><path d="M32 6c13 7 23 18 23 31 0 11-10 21-23 21S9 48 9 37C9 24 19 13 32 6z" fill="currentColor"/><g fill="#6E0A0C"><circle cx="26" cy="30" r="3"/><circle cx="39" cy="38" r="3.5"/><circle cx="29" cy="46" r="2.5"/><circle cx="36" cy="22" r="2"/></g></symbol>
+    <symbol id="i-roti" viewBox="0 0 64 64"><circle cx="32" cy="32" r="25" fill="currentColor"/><g fill="#6E0A0C"><circle cx="24" cy="26" r="3"/><circle cx="40" cy="30" r="2.5"/><circle cx="30" cy="42" r="3.5"/><circle cx="44" cy="43" r="2"/></g></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 15l-.3-.2-3 .9.9-2.9-.2-.3a8.1 8.1 0 0 1 6.9-12.5zM8.9 7.5c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3l-2-1c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.5-.4-.5-.6-.5z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  </defs>
+</svg>
 
-    <main>
-        <h2>Menu</h2>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Mirchi, Taste of Bihar"><span class="logo" role="img" aria-label="Mirchi logo" style="width:86px"></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#story">Our story</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-red" href="#order">Order now</a>
+    </nav>
+  </div>
+</header>
 
-        <!-- Each item has data-name and data-price. JavaScript reads these. -->
-        <div class="item" data-name="Paneer Butter Masala" data-price="200">
-            <div class="info">
-                <h3>Paneer Butter Masala</h3>
-                <p class="price">₹200</p>
-            </div>
-            <div class="counter">
-                <button class="minus" aria-label="Remove one Paneer Butter Masala">−</button>
-                <span class="count">0</span>
-                <button class="plus" aria-label="Add one Paneer Butter Masala">+</button>
-            </div>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">बिहार का स्वाद &nbsp;·&nbsp; Since 2022</span>
+          <h1>Taste of Bihar, fired up fresh.</h1>
+          <p class="lead">Creamy paneer, buttery chicken and bread straight from the tandoor. Pick your plates and send your order on WhatsApp in a minute.</p>
+          <div class="cta-row">
+            <a class="btn btn-cream" href="#menu">See the menu</a>
+            <a class="btn btn-wa" href="https://wa.me/917484880763?text=Hello%20Mirchi!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Order on WhatsApp</a>
+          </div>
+          <p class="hero-contact">Call or WhatsApp: <a href="tel:+917484880763">+91 74848 80763</a></p>
         </div>
-
-        <div class="item" data-name="Roti" data-price="10">
-            <div class="info">
-                <h3>Roti</h3>
-                <p class="price">₹10 each</p>
-            </div>
-            <div class="counter">
-                <button class="minus" aria-label="Remove one Roti">−</button>
-                <span class="count">0</span>
-                <button class="plus" aria-label="Add one Roti">+</button>
-            </div>
+        <div class="logo-panel">
+          <span class="logo" role="img" aria-label="Mirchi logo with a flame and a chilli"></span>
+          <span class="stamp">★ Since 2022 ★</span>
         </div>
+      </div>
 
-        <div class="summary">
-            <p class="total-line">Total: ₹<span id="total">0</span></p>
-            <button id="order-btn" disabled>Order on WhatsApp</button>
+      <div class="perks">
+        <div class="perk"><h3>Since 2022</h3><p>Serving the flavours of Bihar, one plate at a time.</p></div>
+        <div class="perk"><h3>From the tandoor</h3><p>Naan ₹45 a piece. Tandoori roti ₹20 a piece.</p></div>
+        <div class="perk"><h3>Order in a minute</h3><p>Pick your dishes and your order opens in WhatsApp, ready to send.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Our menu</h2>
+        <p>Prices are in rupees, per plate or per piece. Tap Add to build your order.</p>
+      </div>
+
+      <h3 class="group-title">Gravies and mains</h3>
+      <div class="grid">
+        <article class="dish" data-id="paneer" data-name="Paneer Butter Masala" data-price="220" data-unit="plate">
+          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span></div>
+          <div class="dish-body">
+            <span class="tag"><svg aria-hidden="true"><use href="#i-veg"/></svg>Veg</span>
+            <h4>Paneer Butter Masala</h4>
+            <p>Soft paneer in a rich, creamy, buttery tomato gravy.</p>
+            <div class="dish-foot">
+              <span class="price">₹220<small>/ plate</small></span>
+              <button class="btn btn-red btn-sm" data-act="add" data-id="paneer" type="button">Add</button>
+              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="paneer" aria-label="Remove one Paneer Butter Masala">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="paneer" aria-label="Add one Paneer Butter Masala">+</button></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-id="butterchicken" data-name="Butter Chicken" data-price="300" data-unit="plate">
+          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span></div>
+          <div class="dish-body">
+            <span class="tag"><svg aria-hidden="true"><use href="#i-nonveg"/></svg>Non-veg</span>
+            <h4>Butter Chicken</h4>
+            <p>Tender chicken simmered in a smooth, buttery masala.</p>
+            <div class="dish-foot">
+              <span class="price">₹300<small>/ plate</small></span>
+              <button class="btn btn-red btn-sm" data-act="add" data-id="butterchicken" type="button">Add</button>
+              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="butterchicken" aria-label="Remove one Butter Chicken">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="butterchicken" aria-label="Add one Butter Chicken">+</button></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-id="chillichicken" data-name="Chilli Chicken" data-price="190" data-unit="plate">
+          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span></div>
+          <div class="dish-body">
+            <span class="tag"><svg aria-hidden="true"><use href="#i-nonveg"/></svg>Non-veg</span>
+            <h4>Chilli Chicken</h4>
+            <p>Spicy, tangy chicken tossed with peppers and a proper kick of chilli.</p>
+            <div class="dish-foot">
+              <span class="price">₹190<small>/ plate</small></span>
+              <button class="btn btn-red btn-sm" data-act="add" data-id="chillichicken" type="button">Add</button>
+              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="chillichicken" aria-label="Remove one Chilli Chicken">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="chillichicken" aria-label="Add one Chilli Chicken">+</button></div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="group-title">Tandoor breads</h3>
+      <div class="grid">
+        <article class="dish" data-id="naan" data-name="Naan" data-price="45" data-unit="piece">
+          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-naan"/></svg></span></div>
+          <div class="dish-body">
+            <span class="tag"><svg aria-hidden="true"><use href="#i-veg"/></svg>Veg</span>
+            <h4>Naan</h4>
+            <p>Soft, fluffy naan baked in the tandoor. Perfect with any gravy.</p>
+            <div class="dish-foot">
+              <span class="price">₹45<small>/ piece</small></span>
+              <button class="btn btn-red btn-sm" data-act="add" data-id="naan" type="button">Add</button>
+              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="naan" aria-label="Remove one Naan">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="naan" aria-label="Add one Naan">+</button></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish" data-id="roti" data-name="Tandoori Roti" data-price="20" data-unit="piece">
+          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-roti"/></svg></span></div>
+          <div class="dish-body">
+            <span class="tag"><svg aria-hidden="true"><use href="#i-veg"/></svg>Veg</span>
+            <h4>Tandoori Roti</h4>
+            <p>Classic roti with a smoky, lightly charred finish from the tandoor.</p>
+            <div class="dish-foot">
+              <span class="price">₹20<small>/ piece</small></span>
+              <button class="btn btn-red btn-sm" data-act="add" data-id="roti" type="button">Add</button>
+              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="roti" aria-label="Remove one Tandoori Roti">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="roti" aria-label="Add one Tandoori Roti">+</button></div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="group-title" id="order">Your order</h3>
+      <div class="order">
+        <div>
+          <h3>Your plate so far</h3>
+          <div id="cartList"></div>
+          <button class="linkbtn" type="button" data-act="clear" id="clearBtn" hidden>Clear order</button>
         </div>
-    </main>
+        <div>
+          <h3>Send it on WhatsApp</h3>
+          <div class="field">
+            <label for="custName">Your name</label>
+            <input id="custName" type="text" autocomplete="name" placeholder="Name for the order">
+          </div>
+          <div class="field">
+            <label for="custNote">Address or notes</label>
+            <textarea id="custNote" placeholder="Delivery address, spice level, anything we should know"></textarea>
+          </div>
+          <div class="total"><span>Total</span><span id="totalAmt">₹0</span></div>
+          <a class="btn btn-wa" id="waBtn" href="https://wa.me/917484880763" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span id="waLabel">Chat on WhatsApp</span></a>
+          <p class="note">WhatsApp opens with your order already written out. Press send there to place it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script src="script.js"></script>
+  <section class="story" id="story">
+    <div class="wrap">
+      <div class="story-grid">
+        <div class="year">2022<small>Established</small></div>
+        <div>
+          <h2>Bihar's flavours, made with fire.</h2>
+          <p>Mirchi opened in 2022 to bring the taste of Bihar to your plate: bold masalas, rich gravies and bread fresh from the tandoor.</p>
+          <p>Come by, call us, or send your order on WhatsApp. We will have it hot and ready.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="visit">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Find Mirchi</h2>
+        <p>Call us, message us on WhatsApp, or open the map to get to the restaurant.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>Call us</h3>
+          <p class="num">+91 74848 80763</p>
+          <p>Questions, bulk orders or a quick table check.</p>
+          <a class="btn btn-red" href="tel:+917484880763"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call Mirchi</a>
+        </div>
+        <div class="visit-card">
+          <h3>WhatsApp</h3>
+          <p class="num">+91 74848 80763</p>
+          <p>Send your order or ask us anything, any time.</p>
+          <a class="btn btn-wa" href="https://wa.me/917484880763?text=Hello%20Mirchi!" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chat on WhatsApp</a>
+        </div>
+        <div class="visit-card">
+          <h3>Our location</h3>
+          <p>MIRCHI : Taste of Bihar. See us on Google Maps for directions.</p>
+          <a class="btn btn-red" href="https://www.google.com/maps/place/MIRCHI+:+Taste+of+bihar/@25.716763,85.1368247,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x39ed5bdca242a7ab:0xc03da190082b99ef!8m2!3d25.7167582!4d85.1393996!16s%2Fg%2F11jt2629xg?authuser=0&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Open in Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-in">
+    <div class="foot-logo"><span class="logo" role="img" aria-label="Mirchi logo" style="width:80px"></span></div>
+    <p>Mirchi · Taste of Bihar · Since 2022<br>Call or WhatsApp +91 74848 80763</p>
+  </div>
+</footer>
+
+<div class="bar" id="bar" hidden>
+  <div class="bar-in">
+    <div class="bar-sum"><span id="barCount">0 items</span><strong id="barTotal">₹0</strong></div>
+    <a class="btn btn-red btn-sm" href="#order">Review order</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
