@@ -15,9 +15,6 @@
   <defs>
     <symbol id="i-veg" viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="8" r="3.5" fill="currentColor"/></symbol>
     <symbol id="i-nonveg" viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 4l4.2 7.5H3.8z" fill="currentColor"/></symbol>
-    <symbol id="i-bowl" viewBox="0 0 64 64"><path d="M8 30h48c0 14-10 24-24 24S8 44 8 30z" fill="currentColor"/><path d="M5 29h54" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M22 22c-3-4 3-6 0-10M32 22c-3-4 3-6 0-10M42 22c-3-4 3-6 0-10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
-    <symbol id="i-naan" viewBox="0 0 64 64"><path d="M32 6c13 7 23 18 23 31 0 11-10 21-23 21S9 48 9 37C9 24 19 13 32 6z" fill="currentColor"/><g fill="#6E0A0C"><circle cx="26" cy="30" r="3"/><circle cx="39" cy="38" r="3.5"/><circle cx="29" cy="46" r="2.5"/><circle cx="36" cy="22" r="2"/></g></symbol>
-    <symbol id="i-roti" viewBox="0 0 64 64"><circle cx="32" cy="32" r="25" fill="currentColor"/><g fill="#6E0A0C"><circle cx="24" cy="26" r="3"/><circle cx="40" cy="30" r="2.5"/><circle cx="30" cy="42" r="3.5"/><circle cx="44" cy="43" r="2"/></g></symbol>
     <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 15l-.3-.2-3 .9.9-2.9-.2-.3a8.1 8.1 0 0 1 6.9-12.5zM8.9 7.5c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3l-2-1c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.5-.4-.5-.6-.5z"/></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
@@ -57,96 +54,35 @@
       </div>
 
       <div class="perks">
-        <div class="perk"><h3>Since 2022</h3><p>Serving the flavours of Bihar, one plate at a time.</p></div>
-        <div class="perk"><h3>From the tandoor</h3><p>Naan ₹45 a piece. Tandoori roti ₹20 a piece.</p></div>
-        <div class="perk"><h3>Order in a minute</h3><p>Pick your dishes and your order opens in WhatsApp, ready to send.</p></div>
+        <div class="perk"><h3>Family restaurant</h3><p>Dine in with your family. Private cabins available.</p></div>
+        <div class="perk"><h3>Free home delivery</h3><p>On every order of ₹500 or more.</p></div>
+        <div class="perk"><h3>Veg and non-veg</h3><p>North Indian, Chinese, biryani, kebabs and rolls.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="menu">
+  <section class="section menu-section" id="menu">
     <div class="wrap">
       <div class="section-head">
         <h2>Our menu</h2>
-        <p>Prices are in rupees, per plate or per piece. Tap Add to build your order.</p>
+        <p>Veg and non-veg, cooked fresh. Pick a section, tap Add and your order builds below.</p>
       </div>
 
-      <h3 class="group-title">Gravies and mains</h3>
-      <div class="grid">
-        <article class="dish" data-id="paneer" data-name="Paneer Butter Masala" data-price="220" data-unit="plate">
-          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span></div>
-          <div class="dish-body">
-            <span class="tag"><svg aria-hidden="true"><use href="#i-veg"/></svg>Veg</span>
-            <h4>Paneer Butter Masala</h4>
-            <p>Soft paneer in a rich, creamy, buttery tomato gravy.</p>
-            <div class="dish-foot">
-              <span class="price">₹220<small>/ plate</small></span>
-              <button class="btn btn-red btn-sm" data-act="add" data-id="paneer" type="button">Add</button>
-              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="paneer" aria-label="Remove one Paneer Butter Masala">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="paneer" aria-label="Add one Paneer Butter Masala">+</button></div>
-            </div>
-          </div>
-        </article>
-
-        <article class="dish" data-id="butterchicken" data-name="Butter Chicken" data-price="300" data-unit="plate">
-          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span></div>
-          <div class="dish-body">
-            <span class="tag"><svg aria-hidden="true"><use href="#i-nonveg"/></svg>Non-veg</span>
-            <h4>Butter Chicken</h4>
-            <p>Tender chicken simmered in a smooth, buttery masala.</p>
-            <div class="dish-foot">
-              <span class="price">₹300<small>/ plate</small></span>
-              <button class="btn btn-red btn-sm" data-act="add" data-id="butterchicken" type="button">Add</button>
-              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="butterchicken" aria-label="Remove one Butter Chicken">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="butterchicken" aria-label="Add one Butter Chicken">+</button></div>
-            </div>
-          </div>
-        </article>
-
-        <article class="dish" data-id="chillichicken" data-name="Chilli Chicken" data-price="190" data-unit="plate">
-          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span></div>
-          <div class="dish-body">
-            <span class="tag"><svg aria-hidden="true"><use href="#i-nonveg"/></svg>Non-veg</span>
-            <h4>Chilli Chicken</h4>
-            <p>Spicy, tangy chicken tossed with peppers and a proper kick of chilli.</p>
-            <div class="dish-foot">
-              <span class="price">₹190<small>/ plate</small></span>
-              <button class="btn btn-red btn-sm" data-act="add" data-id="chillichicken" type="button">Add</button>
-              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="chillichicken" aria-label="Remove one Chilli Chicken">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="chillichicken" aria-label="Add one Chilli Chicken">+</button></div>
-            </div>
-          </div>
-        </article>
+      <div class="filters" role="group" aria-label="Show veg or non-veg dishes">
+        <button type="button" class="pill is-on" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="pill" data-filter="veg" aria-pressed="false"><svg class="vsym veg" aria-hidden="true"><use href="#i-veg"/></svg>Veg</button>
+        <button type="button" class="pill" data-filter="nonveg" aria-pressed="false"><svg class="vsym nonveg" aria-hidden="true"><use href="#i-nonveg"/></svg>Non-veg</button>
       </div>
 
-      <h3 class="group-title">Tandoor breads</h3>
-      <div class="grid">
-        <article class="dish" data-id="naan" data-name="Naan" data-price="45" data-unit="piece">
-          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-naan"/></svg></span></div>
-          <div class="dish-body">
-            <span class="tag"><svg aria-hidden="true"><use href="#i-veg"/></svg>Veg</span>
-            <h4>Naan</h4>
-            <p>Soft, fluffy naan baked in the tandoor. Perfect with any gravy.</p>
-            <div class="dish-foot">
-              <span class="price">₹45<small>/ piece</small></span>
-              <button class="btn btn-red btn-sm" data-act="add" data-id="naan" type="button">Add</button>
-              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="naan" aria-label="Remove one Naan">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="naan" aria-label="Add one Naan">+</button></div>
-            </div>
-          </div>
-        </article>
+      <nav class="menu-nav" id="catTabs" aria-label="Menu sections"></nav>
 
-        <article class="dish" data-id="roti" data-name="Tandoori Roti" data-price="20" data-unit="piece">
-          <div class="dish-art"><span class="icon"><svg aria-hidden="true"><use href="#i-roti"/></svg></span></div>
-          <div class="dish-body">
-            <span class="tag"><svg aria-hidden="true"><use href="#i-veg"/></svg>Veg</span>
-            <h4>Tandoori Roti</h4>
-            <p>Classic roti with a smoky, lightly charred finish from the tandoor.</p>
-            <div class="dish-foot">
-              <span class="price">₹20<small>/ piece</small></span>
-              <button class="btn btn-red btn-sm" data-act="add" data-id="roti" type="button">Add</button>
-              <div class="stepper" data-stepper hidden><button type="button" data-act="dec" data-id="roti" aria-label="Remove one Tandoori Roti">−</button><output aria-live="polite">0</output><button type="button" data-act="inc" data-id="roti" aria-label="Add one Tandoori Roti">+</button></div>
-            </div>
-          </div>
-        </article>
-      </div>
+      <div id="menuList" class="menu-list"></div>
+      <p class="menu-note" id="menuNote" hidden>* Price to be confirmed.</p>
+    </div>
+  </section>
 
+  <section class="section" id="order-section">
+    <div class="wrap">
       <h3 class="group-title" id="order">Your order</h3>
       <div class="order">
         <div>
@@ -164,6 +100,7 @@
             <label for="custNote">Address or notes</label>
             <textarea id="custNote" placeholder="Delivery address, spice level, anything we should know"></textarea>
           </div>
+          <p class="delivery" id="deliveryNote"></p>
           <div class="total"><span>Total</span><span id="totalAmt">₹0</span></div>
           <a class="btn btn-wa" id="waBtn" href="https://wa.me/917484880763" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span id="waLabel">Chat on WhatsApp</span></a>
           <p class="note">WhatsApp opens with your order already written out. Press send there to place it.</p>
@@ -228,6 +165,7 @@
   </div>
 </div>
 
+<script src="menu.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

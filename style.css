@@ -1,4 +1,4 @@
-/* Layout: cream header over a chilli-red page. Patterned hero with the logo panel, cream dish cards, a cart that writes the WhatsApp message, maroon story band and footer, near-black order bar. */
+/* Layout: cream header over a chilli-red page. Patterned hero with the logo panel, dark textured maroon menu with section tabs, a cart that writes the WhatsApp message, maroon story band and footer, near-black order bar. */
 :root {
   color-scheme: light;
   --maroon: #6E0A0C;
@@ -119,24 +119,92 @@ a { color: inherit; }
 }
 .group-title::after { content: ""; flex: 1; height: 2px; background: var(--coral); }
 
-/* Dish cards */
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
-.dish { background: var(--cream); color: var(--ink); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
-.dish-art { height: 132px; background-color: var(--brick); background-image: var(--pattern); display: grid; place-items: center; }
-.dish-art .icon { width: 86px; height: 86px; border-radius: 50%; background: var(--maroon); display: grid; place-items: center; color: var(--cream); }
-.dish-art .icon svg { width: 52px; height: 52px; }
-.dish-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; min-width: 0; }
-.tag { display: inline-flex; align-items: center; gap: 6px; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
-.tag svg { width: 15px; height: 15px; }
-.dish h4 { font-family: var(--display); font-size: 1.5rem; line-height: 1.15; margin: 0; color: var(--maroon); }
-.dish p { margin: 0; }
-.dish-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: auto; padding-top: 8px; }
+/* Price badge and the - 0 + counter (used by the menu and the order panel) */
 .price { background: var(--ink); color: var(--saffron); border-radius: 10px; padding: 6px 12px; font-weight: 700; font-size: 1.2rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.price small { color: var(--cream); font-weight: 500; font-size: .82rem; margin-left: 4px; }
 .stepper { display: inline-flex; align-items: center; border: 2px solid var(--chilli); border-radius: 10px; overflow: hidden; background: var(--cream); }
 .stepper button { width: 40px; height: 40px; border: 0; background: var(--cream); color: var(--chilli); font: 700 1.4rem/1 var(--body); cursor: pointer; }
 .stepper button:hover { background: var(--blush); }
 .stepper output { min-width: 38px; text-align: center; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* ===== Menu: dark maroon section with a grainy, woven texture ===== */
+.menu-section {
+  --wine: #4A080B;
+  --wine-deep: #360507;
+  background-color: var(--wine);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(45deg, rgba(255, 244, 230, .035) 0 2px, transparent 2px 7px),
+    repeating-linear-gradient(-45deg, rgba(0, 0, 0, .12) 0 2px, transparent 2px 7px),
+    radial-gradient(ellipse 90% 45% at 50% 0%, rgba(217, 8, 10, .34), transparent 70%),
+    radial-gradient(ellipse 80% 40% at 50% 100%, rgba(0, 0, 0, .45), transparent 70%);
+  box-shadow: inset 0 14px 22px -14px rgba(0, 0, 0, .65), inset 0 -14px 22px -14px rgba(0, 0, 0, .65);
+}
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 600 .95rem var(--body); color: var(--cream); background: transparent;
+  border: 2px solid rgba(255, 244, 230, .4); border-radius: 999px; padding: 7px 16px; cursor: pointer;
+}
+.pill:hover { border-color: var(--cream); }
+.pill.is-on { background: var(--cream); color: var(--maroon); border-color: var(--cream); }
+
+/* Veg / non-veg marks: the usual Indian green and red symbols on a cream tile */
+.vsym { width: 20px; height: 20px; flex: none; background: var(--cream); border-radius: 4px; padding: 1px; }
+.vsym.veg { color: #1B7F2A; }
+.vsym.nonveg { color: var(--chilli); }
+.pill .vsym { width: 18px; height: 18px; }
+
+/* Section tabs: stay visible under the header while the list scrolls */
+.menu-nav {
+  position: sticky; top: calc(env(safe-area-inset-top, 0px) + 67px); z-index: 15;
+  display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; margin-top: 16px;
+  background: var(--wine-deep);
+  box-shadow: 0 0 0 100vmax var(--wine-deep); clip-path: inset(0 -100vmax);
+  border-bottom: 2px solid rgba(249, 181, 171, .25);
+  scrollbar-width: none; -webkit-overflow-scrolling: touch;
+}
+.menu-nav::-webkit-scrollbar { display: none; }
+.chip {
+  flex: none; font: 600 .95rem var(--body); white-space: nowrap; cursor: pointer;
+  color: var(--cream); background: transparent;
+  border: 2px solid rgba(255, 244, 230, .35); border-radius: 999px; padding: 8px 16px;
+}
+.chip:hover { border-color: var(--cream); }
+.chip.is-on { background: var(--cream); color: var(--maroon); border-color: var(--cream); }
+
+.menu-list { padding-top: 8px; }
+.cat-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 14px; margin: 24px 0 4px; }
+.cat-head h3 { font-family: var(--display); font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.1; color: var(--saffron); margin: 0; }
+.cat-head .hi { font-size: 1.2rem; color: var(--blush); }
+.group-label {
+  margin: 26px 0 4px; padding-bottom: 8px;
+  font: 700 .9rem var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--blush);
+  border-bottom: 3px double rgba(249, 181, 171, .5);
+}
+
+.mrow { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(255, 244, 230, .14); }
+.mname { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; font-weight: 600; font-size: 1.08rem; }
+.mtitle { flex: none; max-width: 100%; }
+.mname::after { content: ""; flex: 1; min-width: 12px; border-bottom: 2px dotted rgba(255, 244, 230, .3); transform: translateY(5px); }
+.mcheck { color: var(--saffron); font-weight: 700; flex: none; }
+.mopts { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px 16px; }
+.opt { display: flex; align-items: center; gap: 8px; }
+.olabel { font-size: .8rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--blush); }
+.opt .price { font-size: 1.05rem; padding: 5px 10px; }
+.mrp { font-weight: 700; color: var(--saffron); letter-spacing: .05em; }
+.menu-empty { margin: 28px 0; padding: 16px; border: 2px dashed rgba(249, 181, 171, .5); border-radius: 12px; }
+.menu-note { margin: 28px 0 0; font-size: .95rem; color: var(--blush); }
+
+@media (max-width: 600px) {
+  .mrow { flex-direction: column; align-items: stretch; gap: 10px; }
+  .mname::after { display: none; }
+  .mopts { justify-content: flex-start; }
+}
+
+/* Free delivery message in the order panel */
+.delivery { margin: 0 0 12px; padding: 10px 12px; border-radius: 10px; background: var(--blush); color: var(--maroon); font-weight: 600; }
+.delivery.ok { background: #CDE9CF; color: #1B5E20; }
 
 /* Order */
 .order { background: var(--cream); color: var(--ink); border-radius: 20px; padding: 28px; display: grid; grid-template-columns: 1.15fr 1fr; gap: 36px; margin-top: 8px; }
